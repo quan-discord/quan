@@ -110,7 +110,7 @@ The verification system helps you ensure members are legitimate before granting 
 | `,verification enable` | Enable verification for the server |
 | `,verification disable` | Disable verification for the server |
 | `,verification mode easy\|strict` | Set the verification mode |
-| `,verification cooldown <seconds>` | Set the cooldown between verifications (10-3600s) |
+| `,verification cooldown(seconds>` | Set the cooldown between verifications (10-3600s) |
 | `,verification role @role` | Change the verified role |
 | `,verification panel` | Resend the verification panel message |
 | `,verification status` | View current verification settings |
@@ -192,7 +192,7 @@ Display real-time game server status directly in your Discord server.
 | `,status java` | Set server type to Java |
 | `,status channel set #channel` | Set the status display channel |
 | `,status channel remove` | Remove the status channel |
-| `,status channel address <ip>` | Set the server IP address |
+| `,status channel address (ip)` | Set the server IP address |
 #### Example Usage
 **Enabling server status:**
 ```
@@ -219,13 +219,53 @@ Display real-time game server status directly in your Discord server.
 <img width="528" height="162" alt="image" src="https://github.com/user-attachments/assets/47a3f775-5015-48fd-a949-cc14dc8cb19e" />
 
 ---
+### ℹ️ Server Info
+Set and display your server's information channels. Admins can set the server details, and members can view them using simple commands.
+#### Setup Commands (Admin Only)
+| Command | Description |
+|---------|-------------|
+| `,info ip(server ip)` | Set the server IP address |
+| `,info owner(owner)` | Set the server owner name |
+| `,info store(store url)` | Set the server store/shop URL |
+| `,info twitter(twitter)` | Set the server Twitter/X link |
+| `,info youtube(youtube)` | Set the server YouTube channel |
+| `,info teamspeak(teamspeak)` | Set the server Teamspeak address |
+| `,info namemc(namemc)` | Set the server NameMC profile |
+#### Example Usage
+**Setting the server IP:**
+```
+,info ip play.quan.club
+```
+<img width="454" height="163" alt="image" src="https://github.com/user-attachments/assets/5a0295c0-ecbf-4bd8-9b9e-79ff384c7b0d" />
+
+**Setting the server owner:**
+```
+,info owner McDonaldsEnergy
+```
+<img width="540" height="161" alt="image" src="https://github.com/user-attachments/assets/be59a53e-b47e-4fbe-b175-84b82ff2f48b" />
+
+**Setting the server store:**
+```
+,info store store.quan.club
+```
+<img width="511" height="163" alt="image" src="https://github.com/user-attachments/assets/b0001502-3845-4721-84de-bebeadad33d8" />
+
+**Setting social media links:**
+```
+,info twitter quan.club
+,info youtube youtube.com/quan
+,info teamspeak quan.ts
+,info namemc namemc.com/quan
+```
+---
+
 ### ⚙️ Command Management
 Enable or disable specific commands per server. This is great for customization - Server A might not want polls but Server B loves them.
 #### Command Subcommands
 | Command | Description |
 |---------|-------------|
-| `,command disable <command>` | Disable a command for this server |
-| `,command enable <command>` | Re-enable a previously disabled command |
+| `,command disable(command)` | Disable a command for this server |
+| `,command enable(command)` | Re-enable a previously disabled command |
 #### Example Usage
 **Disabling the poll command:**
 ```
@@ -246,9 +286,9 @@ Create and preview embeds before sending them to your server. Perfect for announ
 #### Embed Commands
 | Command | Description |
 |---------|-------------|
-| `,sendembed #channel <embed code>` | Send an embed directly to a channel |
-| `,editembed <message link> <embed code>` | Edit an existing embed you created |
-| `,embedcode <message link>` | Copy an existing embed's code for reuse |
+| `,sendembed #channel (embed code)` | Send an embed directly to a channel |
+| `,editembed(message link) (embed code)` | Edit an existing embed you created |
+| `,embedcode(message link)` | Copy an existing embed's code for reuse |
 #### Embed Code Syntax
 ```
 {title: Your Title}
@@ -287,9 +327,9 @@ Keep your server members informed about the latest updates and changes. Create c
 | `,changelog disable` | Disable the changelog system |
 | `,changelog set #channel` | Set the changelog channel |
 | `,changelog reset` | Reset changelog settings |
-| `,changelog send <message>` | Send the initial changelog message |
-| `,changelog add <entry>` | Add a new entry to the changelog |
-| `,changelog remove <entry_number>` | Remove an entry from the changelog |
+| `,changelog send (message)` | Send the initial changelog message |
+| `,changelog add (entry)` | Add a new entry to the changelog |
+| `,changelog remove (entry_number)` | Remove an entry from the changelog |
 #### Example Usage
 **Enabling and setting up the changelog:**
 ```
