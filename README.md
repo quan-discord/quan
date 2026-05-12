@@ -1,4 +1,4 @@
-# <img src="https://media.discordapp.net/attachments/1229131868495020083/1501698459303153694/i_m_pid_477c_76_119_1108x1108bc_ffffffar_1x1o_landscapepm_4s_630q_90.png?ex=69fd052c&is=69fbb3ac&hm=21614b552e5c0cad91fae8429d43f1126b7c8cf0e3ee703772e74cf15387ffd2&=&format=webp&quality=lossless" width="50" height="50" align="center"> Quan
+# <img src="https://cdn.discordapp.com/attachments/1482801996867178590/1503812492672106618/i_m_pid_477c_76_119_1108x1108bc_ffffffar_1x1o_landscapepm_4s_630q_90.png?ex=6a04b605&is=6a036485&hm=7d59cf45168e9d5d166e559d41dca2a5de43eb2e980e8f935eb122f272eb1334&" width="50" height="50" align="center"> Quan
 > A powerful, modular Discord bot built with discord.py for minecraft servers.
 ![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
 ![Discord](https://img.shields.io/badge/Discord-Pycord-green.svg)
